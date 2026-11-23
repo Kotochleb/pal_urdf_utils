@@ -2,8 +2,8 @@
 Changelog for package pal_urdf_utils
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+2.11.5 (2026-11-23)
+-------------------
 * update e1r specs
 * Contributors: andreacapodacqua
 
