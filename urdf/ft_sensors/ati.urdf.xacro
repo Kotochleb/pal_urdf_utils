@@ -125,9 +125,13 @@
       <mu2>0.9</mu2>
     </gazebo>
 
+    <!-- Mounted on the measuring side of the sensor (sensor link), so that
+         the tool loads go through ${name}_ft_sensor_joint where the Gazebo
+         sensor measures. Same placement as before (0.039998 from the base
+         link = 0.033998 + 0.006). -->
     <joint name="${name}_ft_tool_joint" type="fixed">
-      <origin xyz="0 0 0.039998" rpy="0 0 0" />
-      <parent link="${name}_ft_sensor_base_link" />
+      <origin xyz="0 0 0.006" rpy="0 0 0" />
+      <parent link="${name}_ft_sensor_link" />
       <child link="${name}_ft_tool_link" />
       <axis xyz="0 0 0" />
     </joint>
